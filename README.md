@@ -8,7 +8,7 @@ A game where your foot kidnaps you and forces you to solve riddles to escape
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE)
+This project's source code is licensed under the [MIT License](LICENSE)
 
 Note: All art, sounds, music, and writing were handcrafted by me; All assets are licensed under the [CC BY\-NC\-ND 4.0](LICENSE-ASSETS)
 
