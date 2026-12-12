@@ -10,7 +10,7 @@ A game where your foot kidnaps you and forces you to solve riddles to escape
 
 This project is licensed under the [MIT License](LICENSE)
 
-Note: All art, sounds, music, and writing were handcrafted by me and is licensed under the [CC BY\-NC\-ND 4.0](LICENSE-ASSETS)
+Note: All art, sounds, music, and writing were handcrafted by me; All assets are licensed under the [CC BY\-NC\-ND 4.0](LICENSE-ASSETS)
 
 ## Credits and Third Party Licenses
 
